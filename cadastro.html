@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição ENEM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Inscrição ENEM</h1>
+    </header>
+
+    <main>
+        <div class="caixa">
+
+            <input type="text" id="nomeCompleto" placeholder="Nome Completo"><br><br>
+
+            <input type="text" id="emailCadastro" placeholder="E-mail">
+            <p id="erroEmailCadastro" class="erro"></p>
+
+            <input type="text" id="confirmarEmail" placeholder="Confirmar E-mail"><br><br>
+
+            <input type="text" id="nomeMae" placeholder="Nome da Mãe"><br><br>
+
+            <input type="text" id="nomePai" placeholder="Nome do Pai"><br><br>
+
+            <input type="text" id="endereco" placeholder="Endereço"><br><br>
+
+            <input type="text" id="numero" placeholder="Número"><br><br>
+
+            <input type="text" id="cidade" placeholder="Cidade"><br><br>
+
+            <input type="text" id="estado" placeholder="Estado"><br><br>
+
+            <input type="text" id="pais" placeholder="País"><br><br>
+
+            <input type="text" id="situacao" placeholder="Situação do Ensino Médio"><br><br>
+
+            <input type="text" id="tipoEscola" placeholder="Tipo de Escola"><br><br>
+
+            <input type="password" id="senhaCadastro" placeholder="Senha">
+            <p id="erroSenhaCadastro" class="erro"></p>
+
+            <input type="password" id="confirmarSenha" placeholder="Confirmar Senha">
+            <p id="erroConfirmarSenha" class="erro"></p>
+
+            <button onclick="cadastrar()">
+                Cadastrar
+            </button>
+
+            <button onclick="voltar()">
+                Voltar
+            </button>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Portal ENEM</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
