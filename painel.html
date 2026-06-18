@@ -3,35 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <title>Painel do Candidato</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Portal do Candidato</h1>
+<header>
+    <h2>Portal do Candidato</h2>
 
-    <a href="painel.html">Painel Principal</a>
-    <a href="cursos.html">Verificação de Cursos</a>
-    <a href="inscricao.html">Inscrição</a>
-    <a href="login.html">Sair</a>
+    <nav>
+        <a href="painel.html">Painel Principal</a>
+        <a href="cursos.html">Verificação de Cursos</a>
+        <a href="inscricao.html">Inscrição</a>
+        <a href="login.html">Sair</a>
+    </nav>
+</header>
 
-    <hr>
+<main>
+    <h3>Bem-vindo ao Portal do Candidato</h3>
 
-    <h2>Bem-vindo ao Portal do Candidato</h2>
-
-    <button onclick="location.href='cursos.html'">
+    <div class="card" onclick="location.href='cursos.html'">
         Verificar Cursos
-    </button>
+    </div>
 
-    <br><br>
-
-    <button onclick="location.href='inscricao.html'">
+    <div class="card" onclick="location.href='inscricao.html'">
         Fazer Inscrição
-    </button>
+    </div>
+</main>
 
-    <br><br><br>
-
-    <footer>
-        Portal do Candidato ENEM
-    </footer>
+<footer>
+    Portal do Candidato ENEM
+</footer>
 
 </body>
 </html>
